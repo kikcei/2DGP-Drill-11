@@ -43,9 +43,6 @@ def init():
     zombies = [Zombie() for _ in range(4)]
     game_world.add_objects(zombies, 1)
 
-    for ball in balls:
-        game_world.add_collision_pair('ball:zombie', ball, None)
-
     for zombie in zombies:
         game_world.add_collision_pair('ball:zombie', None, zombie)
 
