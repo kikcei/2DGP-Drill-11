@@ -16,6 +16,7 @@ class Ball:
         self.yv = abs(throwin_speed * math.sin(math.radians(throwin_angle)))   # m/s
         self.stopped = True if throwin_speed == 0.0 else False
 
+
     def draw(self):
         self.image.draw(self.x, self.y)
         draw_rectangle(*self.get_bb())
