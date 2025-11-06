@@ -152,6 +152,7 @@ class Boy:
                 self.RUN : {space_down: self.RUN, right_up: self.IDLE, left_up: self.IDLE, right_down: self.IDLE, left_down: self.IDLE}
             }
         )
+        game_world.add_collision_pair('boy:zombie', self, None)
 
 
 
@@ -184,3 +185,5 @@ class Boy:
         if group == 'boy:ball':
             self.ball_count += 1
             # 충돌한 공을 제거하는 코드는 boy에서 하지말고 ball에서 하자
+        elif group == 'boy:zombie':
+            exit(0)
